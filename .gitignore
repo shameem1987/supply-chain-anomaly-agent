@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.env
+*.log
+.DS_Store
+out/
+demo_data/
+*.jsonl
+!examples/**/*.jsonl
