@@ -2,6 +2,10 @@
 
 **Detect, investigate, explain, propose, approve.** An agent that watches supply-chain planning data (demand, inventory, purchase orders), finds anomalies with robust statistics, investigates each one with read-only tools, links downstream effects back to a root cause, and proposes actions that a human approves before anything happens.
 
+<p align="center">
+  <img src="./assets/demo-preview.png" alt="Supply-chain anomaly HTML report generated from demo run" width="100%" />
+</p>
+
 ```
 CSV data -> validate -> 5 detectors -> investigator agent (tools, bounded, traced)
          -> root-cause linking -> gated action proposals -> report (HTML / MD / JSON)
